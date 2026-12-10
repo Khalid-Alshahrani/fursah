@@ -1,0 +1,22 @@
+# Local dependencies, secrets and generated output (also valid as a standalone project).
+node_modules/
+.venv/
+.env
+.env.*
+!.env.example
+dist/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.log
+*.jsonl
+!backend/evals/dev_cases.jsonl
+!backend/evals/team_cases.jsonl
+!data/samples/*.jsonl
+!data/prepared/**/*.jsonl
+backend/evals/results/
+backend/evals/*.lock
+.DS_Store
+
+frontend/browser-results.json
